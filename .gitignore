@@ -1,0 +1,12 @@
+# PowerShell artifacts
+*.ps1xml
+*.psd1-backup
+
+# Reports / output
+reports/
+*.html
+*.json
+
+# OS cruft
+.DS_Store
+Thumbs.db
